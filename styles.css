@@ -28,7 +28,7 @@ h1{font-size:clamp(2rem,5vw,3.1rem);max-width:16ch;margin-bottom:20px}
 .dot{flex:none;width:14px;height:14px;margin-top:4px;border:2px solid;display:inline-block;position:relative}
 .dot::after{content:"";position:absolute;inset:2px;border-radius:50%;background:currentColor}
 .dot.veg{color:var(--green)}.dot.non{color:var(--red)}
-.price{margin:0;font-weight:700}
+.price{margin:0;font-weight:600}
 .add,.cta,.go{padding:10px 16px;border:2px solid var(--ink);background:var(--accent);color:var(--ink);font-weight:700}
 .body .add{margin-top:auto}
 .step{display:inline-flex;align-items:center;border:2px solid var(--ink);margin-top:auto;align-self:flex-start}
